@@ -1,0 +1,11 @@
+accuracy,macro_f1,weighted_f1,model,experiment,ablation,include_city,include_time,include_btx,smote,class_weight
+0.8213983409514136,0.7994662323177014,0.8215946120459137,With SMOTENC,ablation_With SMOTENC,With SMOTENC,True,True,True,True,
+0.8220755036397495,0.7925753516028702,0.820537643000667,Without class_weight,ablation_Without class_weight,Without class_weight,True,True,True,False,
+0.8213983409514136,0.79225390321671,0.8197513632218411,With BTX features,ablation_With BTX features,With BTX features,True,True,True,False,balanced_subsample
+0.8213983409514136,0.79225390321671,0.8197513632218411,Without SMOTENC,ablation_Without SMOTENC,Without SMOTENC,True,True,True,False,balanced_subsample
+0.8213983409514136,0.79225390321671,0.8197513632218411,With class_weight,ablation_With class_weight,With class_weight,True,True,True,False,balanced_subsample
+0.8166582021330625,0.7895694538722869,0.8149062736731395,Pollutant-only features,ablation_Pollutant-only features,Pollutant-only features,False,False,False,False,balanced_subsample
+0.8173353648213983,0.7887752210610982,0.8156404402355075,Pollutants + City + Time features,ablation_Pollutants + City + Time features,Pollutants + City + Time features,True,True,False,False,balanced_subsample
+0.8173353648213983,0.7887752210610982,0.8156404402355075,Without BTX features,ablation_Without BTX features,Without BTX features,True,True,False,False,balanced_subsample
+0.8164889114609785,0.7887583829566922,0.814673242368288,Pollutants + Time features,ablation_Pollutants + Time features,Pollutants + Time features,False,True,False,False,balanced_subsample
+0.8146267140680549,0.7870142872034308,0.8126989380599005,Pollutants + City,ablation_Pollutants + City,Pollutants + City,True,False,False,False,balanced_subsample

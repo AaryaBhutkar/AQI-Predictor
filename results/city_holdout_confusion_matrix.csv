@@ -1,0 +1,7 @@
+actual,Good,Satisfactory,Moderate,Poor,Very Poor,Severe
+Good,106,123,0,0,0,0
+Satisfactory,102,2211,162,25,12,0
+Moderate,15,894,827,265,60,2
+Poor,1,51,318,283,94,0
+Very Poor,0,76,119,151,246,2
+Severe,0,6,291,240,157,8

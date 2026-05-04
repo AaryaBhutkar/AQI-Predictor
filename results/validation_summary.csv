@@ -1,0 +1,4 @@
+accuracy,macro_f1,weighted_f1,model,experiment,validation_setup,notes
+0.8215676316234976,0.7994970481916438,0.821774467075712,SMOTENC + Random Forest,Stratified random 80/20,Stratified random 80/20,Random 20% test split stratified by AQI_Bucket.
+0.7832544123977615,0.7495918274888225,0.7825585959248409,SMOTENC + Random Forest,Time-aware 2020 holdout,Time-aware 2020 holdout,Train on 2015-2019 and test on 2020 records.
+0.5376077114064554,0.4057913324468034,0.4988132547843871,SMOTENC + Random Forest,City holdout,City holdout,Test cities: Ahmedabad; Chennai; Coimbatore; Ernakulam; Jorapokhar; Thiruvananthapuram

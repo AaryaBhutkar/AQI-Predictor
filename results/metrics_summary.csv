@@ -1,0 +1,5 @@
+accuracy,macro_f1,weighted_f1,model,experiment
+0.8232605383443372,0.8010001732009555,0.8226690006805993,Tuned Random Forest,model_comparison_Tuned Random Forest
+0.8220755036397495,0.8009749097735291,0.8222998369662355,SMOTENC + Random Forest,model_comparison_SMOTENC + Random Forest
+0.8200440155747418,0.7923848392433744,0.8184391822706348,Random Forest,model_comparison_Random Forest
+0.8151345860843068,0.7914592891565077,0.8135161743471981,ExtraTrees,model_comparison_ExtraTrees
